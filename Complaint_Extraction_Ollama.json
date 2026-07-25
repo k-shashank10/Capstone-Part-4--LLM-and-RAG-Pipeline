@@ -1,0 +1,122 @@
+[
+    {
+        "grievance_id": "KDMC-GOV-2026-01",
+        "department": "Water_Supply",
+        "urgency": "High",
+        "location_ward": "Shivaji Chowk",
+        "citizen_sentiment": "Frustrated",
+        "summary": "Main water pipeline burst near Shivaji Chowk, clean water wasted on the road"
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-02",
+        "department": "Street_Lighting",
+        "urgency": "High",
+        "location_ward": "Station Road",
+        "citizen_sentiment": "Concerned",
+        "summary": "Three major streetlights on Station Road have been non-functional for over a week, posing safety risks to women walking home at night."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-03",
+        "department": "Sanitation",
+        "urgency": "High",
+        "location_ward": "Sector 4 housing society",
+        "citizen_sentiment": "Frustrated",
+        "summary": "Garbage not collected from Sector 4 housing society for four days"
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-04",
+        "department": "Roads_Infrastructure",
+        "urgency": "High",
+        "location_ward": "Gandhi Nagar intersection",
+        "citizen_sentiment": "Concerned",
+        "summary": "Huge potholes opened near Gandhi Nagar intersection after heavy rain, causing bike skidding accidents."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-05",
+        "department": "Electricity",
+        "urgency": "Low",
+        "location_ward": "residential blocks",
+        "citizen_sentiment": "Concerned",
+        "summary": "Low voltage fluctuations in residential blocks causing damage to home appliances"
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-06",
+        "department": "Water_Supply",
+        "urgency": "Low",
+        "location_ward": "public community toilet block",
+        "citizen_sentiment": "Frustrated",
+        "summary": "Public community toilet block lacks water supply and is unusable."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-07",
+        "department": "Water_Supply",
+        "urgency": "High",
+        "location_ward": "Nehru Park",
+        "citizen_sentiment": "Concerned",
+        "summary": "Manhole cover missing near municipal primary school, posing hazard to children."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-08",
+        "department": "Water_Supply",
+        "urgency": "High",
+        "location_ward": "Market Yard",
+        "citizen_sentiment": "Frustrated",
+        "summary": "Overflowing wastewater outside food vendor stalls at Market Yard"
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-09",
+        "department": "Electricity",
+        "urgency": "Emergency",
+        "location_ward": "Ward No. 7",
+        "citizen_sentiment": "Concerned",
+        "summary": "Transformer sparking near commercial complex in Ward No. 7 needs emergency repair"
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-10",
+        "department": "Roads_Infrastructure",
+        "urgency": "High",
+        "location_ward": "central bus depot",
+        "citizen_sentiment": "Concerned",
+        "summary": "Stray cattle obstructing peak hour traffic near central bus depot"
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-11",
+        "department": "Water_Supply",
+        "urgency": "Low",
+        "location_ward": "layout",
+        "citizen_sentiment": "Frustrated",
+        "summary": "Drinking water supply is running discolored and muddy brown since yesterday morning."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-12",
+        "department": "Roads_Infrastructure",
+        "urgency": "Medium",
+        "location_ward": "Green Park Extension",
+        "citizen_sentiment": "Concerned",
+        "summary": "Illegal dumping of construction debris is blocking half of the internal access road in Green Park extension."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-13",
+        "department": "Street_Lighting",
+        "urgency": "Low",
+        "location_ward": "Royal Palms layout",
+        "citizen_sentiment": "Concerned",
+        "summary": "Garden park lights in Royal Palms layout are glowing all day and night, wasting public electricity."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-14",
+        "department": "Water_Supply",
+        "urgency": "Low",
+        "location_ward": "Public park",
+        "citizen_sentiment": "Concerned",
+        "summary": "Broken playground equipment with sharp metal edges in public park."
+    },
+    {
+        "grievance_id": "KDMC-GOV-2026-15",
+        "department": "Roads_Infrastructure",
+        "urgency": "High",
+        "location_ward": "temple square",
+        "citizen_sentiment": "Concerned",
+        "summary": "Tree branches hanging over high-tension power lines near residential temple square."
+    }
+]

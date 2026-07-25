@@ -1,0 +1,9 @@
+# Ignore local environment files containing API keys
+.env
+env/
+venv/
+__pycache__/
+
+# Ignore database or local cache files
+*.db
+*.sqlite3
