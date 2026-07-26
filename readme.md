@@ -1,6 +1,6 @@
 # Part 4: LLM-Powered Structured Insight & Retrieval Feature 
 This project implements two core modules: **Task 1 (Structured Extraction with Schema Validation for Public Grievances)** and **Task 2 (Retrieval-Augmented Generation Mini-Pipeline for Space Exploration with Streamlit UI/UX)**.
-
+**Streamlit App Link:** https://capstone-part-4--llm-and-rag-pipeline-bnepnfjshdeu6xbdg82i5t.streamlit.app/
 ---
 
 ## Project Structure
